@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#000000",
+                        "surface-container-high": "#e7e8e9",
+                        "on-surface-variant": "#45464c",
+                        "on-tertiary-container": "#968065",
+                        "on-tertiary-fixed": "#261906",
+                        "secondary-fixed-dim": "#adc6ff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-tint": "#575e70",
+                        "inverse-on-surface": "#f0f1f2",
+                        "surface-container": "#edeeef",
+                        "on-secondary-fixed": "#001a42",
+                        "on-secondary": "#ffffff",
+                        "on-primary-container": "#7d8497",
+                        "on-primary": "#ffffff",
+                        "surface-bright": "#f8f9fa",
+                        "surface": "#f8f9fa",
+                        "on-primary-fixed": "#141b2b",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#dcc2a4",
+                        "on-surface": "#191c1d",
+                        "on-secondary-container": "#fefcff",
+                        "on-error-container": "#93000a",
+                        "secondary-container": "#2170e4",
+                        "on-tertiary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#f9debf",
+                        "secondary-fixed": "#d8e2ff",
+                        "outline-variant": "#c6c6cd",
+                        "on-primary-fixed-variant": "#404758",
+                        "inverse-primary": "#c0c6db",
+                        "primary-fixed-dim": "#c0c6db",
+                        "primary": "#000000",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed-variant": "#004395",
+                        "surface-container-highest": "#e1e3e4",
+                        "primary-fixed": "#dce2f7",
+                        "inverse-surface": "#2e3132",
+                        "surface-variant": "#e1e3e4",
+                        "secondary": "#0058be",
+                        "background": "#f8f9fa",
+                        "outline": "#76777d",
+                        "primary-container": "#141b2b",
+                        "on-background": "#191c1d",
+                        "surface-container-low": "#f3f4f5",
+                        "on-tertiary-fixed-variant": "#55442d",
+                        "tertiary-container": "#261906",
+                        "surface-dim": "#d9dadb"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "content-max-width": "720px",
+                        "gutter": "24px",
+                        "unit": "8px",
+                        "section-gap": "120px",
+                        "margin-page": "64px"
+                    },
+                    "fontFamily": {
+                        "meta": ["Inter"],
+                        "h1": ["Newsreader"],
+                        "body-md": ["Inter"],
+                        "h3": ["Newsreader"],
+                        "display-xl": ["Newsreader"],
+                        "h2": ["Newsreader"],
+                        "label-caps": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "meta": ["14px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                        "h1": ["48px", {"lineHeight": "1.2", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                        "display-xl": ["60px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                        "h2": ["32px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                        "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.7", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .drop-cap::first-letter {
+            float: left;
+            font-family: 'Newsreader', serif;
+            font-size: 5rem;
+            line-height: 0.8;
+            padding-right: 0.5rem;
+            padding-top: 0.3rem;
+            font-weight: 300;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased">
+<header id="mainHeader" class="fixed top-0 left-0 right-0 z-50 bg-transparent transition-colors duration-300">
+<nav class="flex justify-between items-center w-full px-8 py-6 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-4">
+<a class="flex items-center gap-2 text-white hover:opacity-80 transition-opacity font-meta text-meta" href="index.html">
+<span class="material-symbols-outlined text-sm">arrow_back</span>
+                    Volver al Inicio
+                </a>
+</div>
+<div class="flex items-center gap-8">
+<span class="text-white font-serif uppercase tracking-tighter font-bold text-lg">Gran Angular</span>
+</div>
+<div class="flex items-center">
+<a href="index.html#contacto" class="bg-white text-black px-6 py-2 font-meta text-meta uppercase tracking-wider font-semibold">Contacto</a>
+</div>
+</nav>
+</header>
+<section class="relative h-screen w-full flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 bg-black/60 z-10"></div>
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="dramatic wide shot of a classic printing press" src="https://images.unsplash.com/photo-1495020689067-958852a7765e?q=80&w=1469&auto=format&fit=crop"/>
+<div class="relative z-20 text-center px-4 max-w-4xl">
+<h1 class="font-h1 text-display-xl text-white mb-8">El Género Periodístico como Medio de Relacionar el Acontecimiento con el Contexto</h1>
+<div class="flex flex-col items-center gap-4">
+<div class="flex items-center gap-3 text-white/80 font-meta text-meta tracking-widest uppercase">
+<span>Estudio Principal</span>
+<span class="w-1 h-1 bg-white/40 rounded-full"></span>
+<span>2024</span>
+</div>
+<span class="bg-secondary text-white px-3 py-1 font-label-caps text-label-caps rounded-sm">IA ENHANCED</span>
+</div>
+</div>
+<div class="absolute bottom-12 left-1/2 -translate-x-1/2 z-20 animate-bounce">
+<span class="material-symbols-outlined text-white text-3xl">expand_more</span>
+</div>
+</section>
+<main class="relative z-10 bg-white dark:bg-neutral-950 py-32">
+<article class="max-w-[720px] mx-auto px-6 font-body-lg text-body-lg text-neutral-800 dark:text-neutral-200">
+<p class="drop-cap mb-12 leading-relaxed">
+                El periodismo, en su función más esencial, no es simplemente un registrador de eventos aislados. A través de los géneros periodísticos, este oficio establece puentes entre lo que sucede y el entramado más amplio de causas, consecuencias y significados que constituyen la realidad histórica. Comprender esta capacidad mediadora del género periodístico es comprender el verdadero poder del periodismo como herramienta de conocimiento.
+            </p>
+<h2 class="font-h2 text-h2 text-neutral-900 dark:text-neutral-50 mt-20 mb-8">El Acontecimiento Aislado vs. la Realidad Contextualizada</h2>
+<p class="mb-8">
+                Cuando un periódico limita su práctica a la transcripción de hechos —un incendio, una elección, un desastre— reduce la realidad a fragmentos incomprensibles. El lector recibe datos dispersos sin herramientas para procesarlos. ¿Por qué ocurrió este incendio? ¿Qué consecuencias tendrá esta elección? ¿Dónde se inserta este desastre en una cadena de causalidades?
+            </p>
+<div class="my-20 border-l-2 border-primary pl-10 py-2">
+<blockquote class="italic font-h3 text-h3 text-neutral-900 dark:text-neutral-50 mb-4 leading-snug">
+                    "Un periódico no es simplemente un registro de lo que ocurre; es un mapa del mundo que ayuda al lector a navegar la complejidad."
+                </blockquote>
+<cite class="font-meta text-meta text-neutral-500 uppercase tracking-widest">— Walter Lippmann</cite>
+</div>
+<p class="mb-12">
+                Los géneros periodísticos fueron desarrollados precisamente para llenar este vacío. La noticia proporciona los datos esenciales; la crónica añade el contexto temporal y espacial; el reportaje de profundidad revela las estructuras ocultas; la columna de análisis ofrece interpretaciones fundamentadas. Cada género cumple una función específica en la tarea de relacionar el acontecimiento con el contexto.
+            </p>
+<h2 class="font-h2 text-h2 text-neutral-900 dark:text-neutral-50 mt-20 mb-8">Estructura y Función de los Géneros</h2>
+<p class="mb-8">
+                La clasificación tradicional de los géneros periodísticos —informativos, interpretativos y de opinión— no es arbitraria. Responde a una lógica funcional: mientras más cercano sea un género al polo informativo, mayor énfasis en la trascripción de hechos; mientras más cerca del polo interpretativo, mayor peso en la contextualización y el análisis.
+            </p>
+<h3 class="font-h3 text-h3 text-neutral-900 dark:text-neutral-50 mt-16 mb-6 uppercase tracking-tight text-sm font-bold">Géneros Informativos</h3>
+<p class="mb-8">
+                La noticia y la información breve son los géneros del dato puro. Siguen la estructura de la pirámide invertida: lo más importante primero, permitiendo al lector abandonar la lectura en cualquier momento sin perder lo esencial. Sin embargo, incluso en estos formatos aparentemente simples, existe una selección —qué incluir, qué omitir— que implica una primera capa de contextualización.
+            </p>
+<h3 class="font-h3 text-h3 text-neutral-900 dark:text-neutral-50 mt-16 mb-6 uppercase tracking-tight text-sm font-bold">Géneros Interpretativos</h3>
+<p class="mb-12">
+                El reportaje, la crónica y el perfil constituyen el núcleo de la contextualización periodística. Estos géneros permiten la inmersión, la profundidad histórica, la presentación de múltiples perspectivas. El periodista abandona su rol de simple transmisor para convertirse en mediador activo entre el lector y la complejidad del mundo.
+            </p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 my-16">
+<figure class="group">
+<div class="overflow-hidden border border-neutral-200">
+<img class="w-full aspect-[4/5] object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="Newspaper printing press" src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?q=80&w=1470&auto=format&fit=crop"/>
+</div>
+<figcaption class="mt-4 font-meta text-meta text-neutral-500 italic">
+                        La evolución del formato: del periódico impreso al medio digital.
+                    </figcaption>
+</figure>
+<figure class="group">
+<div class="overflow-hidden border border-neutral-200">
+<img class="w-full aspect-[4/5] object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="Journalist at work" src="https://images.unsplash.com/photo-1586339949916-3e9457bef6d3?q=80&w=1470&auto=format&fit=crop"/>
+</div>
+<figcaption class="mt-4 font-meta text-meta text-neutral-500 italic">
+                        El periodista como mediador: entre el dato y la interpretación.
+                    </figcaption>
+</figure>
+</div>
+<h2 class="font-h2 text-h2 text-neutral-900 dark:text-neutral-50 mt-20 mb-8">La Pirámide Invertida y sus Límites</h2>
+<p class="mb-8">
+                El modelo de la pirámide invertida, heredado del telégrafo y la guerra civil estadounidense, optimiza la transmisión de información esencial. Pero su éxito comunicativo tiene un costo: la fragmentación de la realidad. Al presentar solo los hechos más importantes sin el andamiaje que los sostiene, este modelo produce ciudadanos bien informados sobre eventos individuales pero incapaces de conectar esos eventos en una narrativa coherente.
+            </p>
+<p class="mb-12">
+                Las nuevas narrativas periodísticas buscan superar esta limitación. El periodismo narrativo, el longform digital, el data journalism: todas estas tendencias apuntan hacia un periodismo que no solo informa qué ocurrió, sino por qué ocurrió y qué significa dentro de un contexto más amplio. La tecnología digital, paradójicamente, permite ahora lo que las restricciones del papel impedían: extensión sin límite, profundidad sin sacrificio de accesibilidad.
+            </p>
+<h2 class="font-h2 text-h2 text-neutral-900 dark:text-neutral-50 mt-20 mb-8">El Contexto como Derecho Humano</h2>
+<p class="mb-8">
+                En un sentido profundo, el acceso a la información contextualizada es un derecho democrático fundamental. Un ciudadano que recibe solo hechos aislados sin herramientas de interpretación está en desventaja frente a uno que comprende las estructuras y procesos que generan esos hechos. La calidad de la democracia depende, en parte, de la calidad del periodismo contextual.
+            </p>
+<div class="my-20 border-l-2 border-primary pl-10 py-2">
+<blockquote class="italic font-h3 text-h3 text-neutral-900 dark:text-neutral-50 mb-4 leading-snug">
+                    "El derecho a la información no es solo el derecho a conocer hechos, sino el derecho a comprenderlos."
+                </blockquote>
+<cite class="font-meta text-meta text-neutral-500 uppercase tracking-widest">— Artículo 19, Declaración Universal de Derechos Humanos</cite>
+</div>
+<hr class="my-24 border-neutral-200"/>
+<div class="flex items-center gap-6 mb-20 p-8 border border-neutral-100 bg-neutral-50">
+<img class="w-20 h-20 rounded-full object-cover" data-alt="Portrait of the researcher" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1470&auto=format&fit=crop"/>
+<div>
+<h4 class="font-h3 text-h3 text-sm font-bold uppercase mb-1">Yaurimar Sánchez González</h4>
+<p class="font-meta text-meta text-neutral-600">Investigación de Periodismo y Comunicación. Estudiante del Programa de Comunicación Social, Universidad Nacional Experimental de las Artes.</p>
+</div>
+</div>
+<h2 class="font-h2 text-h2 text-neutral-900 dark:text-neutral-50 mt-20 mb-8">Conclusión</h2>
+<p class="mb-8">
+                El género periodístico no es una mera convención formal; es una herramienta epistemológica que determina qué puedeconocerse y cómo. La evolución histórica de los géneros revela un movimiento progresiva hacia mayor profundidad contextual, mayor pluralidad de voces, mayor transparencia metodológica.
+            </p>
+<p class="mb-12">
+                En la era de la sobreinformación y la posverdad, el dominio de los géneros periodísticos —saber cuándo usar cada uno, cómo aprovechar sus posibilidades, dónde están sus límites— se convierte en competencia esencial no solo para periodistas profesionales, sino para todo ciudadano que busca comprender su mundo de manera informada y crítica.
+            </p>
+</article>
+</main>
+<footer class="bg-neutral-50 dark:bg-neutral-900 border-t border-neutral-200 dark:border-neutral-800 mt-32">
+<div class="w-full py-16 px-8 flex flex-col md:flex-row justify-between items-start max-w-7xl mx-auto gap-8">
+<div class="max-w-sm">
+<span class="text-lg font-bold text-neutral-900 dark:text-neutral-50 font-serif mb-4 block">Gran Angular</span>
+<p class="font-serif text-sm text-neutral-600 dark:text-neutral-400 leading-relaxed">
+                    © 2026 Gran Angular. Todos los derechos reservados. Una publicación dedicada a la excelencia en el periodismo de profundidad y la investigación académica.
+                </p>
+</div>
+<div class="grid grid-cols-1 gap-y-4">
+<a class="text-neutral-500 dark:text-neutral-400 font-serif text-sm hover:text-neutral-900 dark:hover:text-neutral-50 transition-colors" href="index.html#contacto">Contacto</a>
+</div>
+</div>
+</footer>
+<script>
+  window.addEventListener('scroll', () => {
+    const header = document.getElementById('mainHeader');
+    if (window.scrollY > 50) {
+      header.classList.remove('bg-transparent');
+      header.classList.add('bg-black/90', 'backdrop-blur-sm');
+    } else {
+      header.classList.add('bg-transparent');
+      header.classList.remove('bg-black/90', 'backdrop-blur-sm');
+    }
+  });
+</script>
+</body></html>

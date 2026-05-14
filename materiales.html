@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#000000",
+                        "surface-container-high": "#e7e8e9",
+                        "on-surface-variant": "#45464c",
+                        "on-tertiary-container": "#968065",
+                        "on-tertiary-fixed": "#261906",
+                        "secondary-fixed-dim": "#adc6ff",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-tint": "#575e70",
+                        "inverse-on-surface": "#f0f1f2",
+                        "surface-container": "#edeeef",
+                        "on-secondary-fixed": "#001a42",
+                        "on-secondary": "#ffffff",
+                        "on-primary-container": "#7d8497",
+                        "on-primary": "#ffffff",
+                        "surface-bright": "#f8f9fa",
+                        "surface": "#f8f9fa",
+                        "on-primary-fixed": "#141b2b",
+                        "error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#dcc2a4",
+                        "on-surface": "#191c1d",
+                        "on-secondary-container": "#fefcff",
+                        "on-error-container": "#93000a",
+                        "secondary-container": "#2170e4",
+                        "on-tertiary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#f9debf",
+                        "secondary-fixed": "#d8e2ff",
+                        "outline-variant": "#c6c6cd",
+                        "on-primary-fixed-variant": "#404758",
+                        "inverse-primary": "#c0c6db",
+                        "primary-fixed-dim": "#c0c6db",
+                        "primary": "#000000",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed-variant": "#004395",
+                        "surface-container-highest": "#e1e3e4",
+                        "primary-fixed": "#dce2f7",
+                        "inverse-surface": "#2e3132",
+                        "surface-variant": "#e1e3e4",
+                        "secondary": "#0058be",
+                        "background": "#f8f9fa",
+                        "outline": "#76777d",
+                        "primary-container": "#141b2b",
+                        "on-background": "#191c1d",
+                        "surface-container-low": "#f3f4f5",
+                        "on-tertiary-fixed-variant": "#55442d",
+                        "tertiary-container": "#261906",
+                        "surface-dim": "#d9dadb"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "content-max-width": "720px",
+                        "gutter": "24px",
+                        "unit": "8px",
+                        "section-gap": "120px",
+                        "margin-page": "64px"
+                    },
+                    "fontFamily": {
+                        "meta": ["Inter"],
+                        "h1": ["Newsreader"],
+                        "body-md": ["Inter"],
+                        "h3": ["Newsreader"],
+                        "display-xl": ["Newsreader"],
+                        "h2": ["Newsreader"],
+                        "label-caps": ["Inter"],
+                        "body-lg": ["Inter"]
+                    },
+                    "fontSize": {
+                        "meta": ["14px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                        "h1": ["48px", {"lineHeight": "1.2", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                        "display-xl": ["60px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                        "h2": ["32px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                        "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.7", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .drop-cap::first-letter {
+            float: left;
+            font-family: 'Newsreader', serif;
+            font-size: 5rem;
+            line-height: 0.8;
+            padding-right: 0.5rem;
+            padding-top: 0.3rem;
+            font-weight: 300;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased">
+<header id="mainHeader" class="fixed top-0 left-0 right-0 z-50 bg-transparent transition-colors duration-300">
+<nav class="flex justify-between items-center w-full px-8 py-6 max-w-screen-2xl mx-auto">
+<div class="flex items-center gap-4">
+<a class="flex items-center gap-2 text-white hover:opacity-80 transition-opacity font-meta text-meta" href="index.html">
+<span class="material-symbols-outlined text-sm">arrow_back</span>
+                    Volver al Inicio
+                </a>
+</div>
+<div class="flex items-center gap-8">
+<span class="text-white font-serif uppercase tracking-tighter font-bold text-lg">Gran Angular</span>
+</div>
+<div class="flex items-center">
+<a href="index.html#contacto" class="bg-white text-black px-6 py-2 font-meta text-meta uppercase tracking-wider font-semibold">Contacto</a>
+</div>
+</nav>
+</header>
+<section class="relative h-screen w-full flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 bg-black/60 z-10"></div>
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="Library archive with books" src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?q=80&w=1469&auto=format&fit=crop"/>
+<div class="relative z-20 text-center px-4 max-w-4xl">
+<h1 class="font-h1 text-display-xl text-white mb-8">Materiales de Descarga</h1>
+<div class="flex flex-col items-center gap-4">
+<div class="flex items-center gap-3 text-white/80 font-meta text-meta tracking-widest uppercase">
+<span>Recursos</span>
+<span class="w-1 h-1 bg-white/40 rounded-full"></span>
+<span>2024</span>
+</div>
+<span class="bg-secondary text-white px-3 py-1 font-label-caps text-label-caps rounded-sm">RECURSOS</span>
+</div>
+</div>
+<div class="absolute bottom-12 left-1/2 -translate-x-1/2 z-20 animate-bounce">
+<span class="material-symbols-outlined text-white text-3xl">expand_more</span>
+</div>
+</section>
+<main class="relative z-10 bg-white dark:bg-neutral-950 py-32">
+<article class="max-w-[720px] mx-auto px-6 font-body-lg text-body-lg text-neutral-800 dark:text-neutral-200">
+<p class="drop-cap mb-12 leading-relaxed">
+                La investigación en géneros periodísticos requiere acceso a materiales de referencia que muchas veces permanecen dispersos en archivos físicos o bases de datos de difícil acceso. Esta sección concentra los recursos más relevantes para estudiantes, investigadores y profesionales del periodismo interesados en profundizar su comprensión de los géneros informativos.
+            </p>
+<h2 class="font-h2 text-h2 text-neutral-900 dark:text-neutral-50 mt-20 mb-8">Materiales Disponibles</h2>
+
+<h3 class="font-h3 text-h3 text-neutral-900 dark:text-neutral-50 mt-20 mb-8">IA y el Periodismo</h3>
+<p class="mb-8">
+                Documento sobre el impacto de la inteligencia artificial en el periodismo contemporáneo, sus desafíos éticos y oportunidades para la investigación informativa.
+            </p>
+<a href="IA_Y_el_periodismo.pdf" download class="my-12 p-8 bg-neutral-50 border border-neutral-200 hover:bg-neutral-100 transition-colors cursor-pointer group block">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-4">
+                <span class="material-symbols-outlined text-secondary text-3xl">description</span>
+                <div>
+                  <h4 class="font-h3 text-h3 text-neutral-900 mb-1">IA y el periodismo.pdf</h4>
+                  <p class="font-meta text-meta text-neutral-500">PDF</p>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-neutral-400 group-hover:text-secondary transition-colors">download</span>
+            </div>
+          </a>
+
+<h3 class="font-h3 text-h3 text-neutral-900 dark:text-neutral-50 mt-20 mb-8">La Crónica: El Rostro Humano de la Noticia</h3>
+<p class="mb-8">
+                Reflexión sobre el papel de la crónica como género que humaniza la información, conectando los hechos con la experiencia vivida de las personas.
+            </p>
+<a href="la_cronica_el_rostro_humano_de_la_noticia.pdf" download class="my-12 p-8 bg-neutral-50 border border-neutral-200 hover:bg-neutral-100 transition-colors cursor-pointer group block">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-4">
+                <span class="material-symbols-outlined text-secondary text-3xl">description</span>
+                <div>
+                  <h4 class="font-h3 text-h3 text-neutral-900 mb-1">La crónica: el rostro humano de la noticia.pdf</h4>
+                  <p class="font-meta text-meta text-neutral-500">PDF</p>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-neutral-400 group-hover:text-secondary transition-colors">download</span>
+            </div>
+          </a>
+
+<h3 class="font-h3 text-h3 text-neutral-900 dark:text-neutral-50 mt-20 mb-8">Fundamentos de Teoría del Periodismo</h3>
+<p class="mb-8">
+                Documento base sobre los fundamentos teóricos del periodismo, esencial para comprender la evolución y la práctica de los géneros informativos.
+            </p>
+<a href="fundamentos de teoria del periodismo.pdf" download class="my-12 p-8 bg-neutral-50 border border-neutral-200 hover:bg-neutral-100 transition-colors cursor-pointer group block">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-4">
+                <span class="material-symbols-outlined text-secondary text-3xl">description</span>
+                <div>
+                  <h4 class="font-h3 text-h3 text-neutral-900 mb-1">Fundamentos de teoría del periodismo.pdf</h4>
+                  <p class="font-meta text-meta text-neutral-500">PDF</p>
+                </div>
+              </div>
+              <span class="material-symbols-outlined text-neutral-400 group-hover:text-secondary transition-colors">download</span>
+            </div>
+          </a>
+<hr class="my-24 border-neutral-200"/>
+<div class="p-8 bg-primary-container text-on-primary">
+<h3 class="font-h3 text-h3 text-white mb-4">Acceso Exclusivo</h3>
+<p class="font-meta text-meta text-on-primary-container leading-relaxed">
+                Estos materiales están disponibles exclusivamente para investigadores y estudiantes registrados en la red académica. Para obtener acceso completo, contacte a través del formulario de contacto o escriba directamente a: <a href="mailto:yaurimaarsg30@gmail.com" class="underline hover:text-white">yaurimaarsg30@gmail.com</a>
+            </p>
+</div>
+</article>
+</main>
+<footer class="bg-neutral-50 dark:bg-neutral-900 border-t border-neutral-200 dark:border-neutral-800 mt-32">
+<div class="w-full py-16 px-8 flex flex-col md:flex-row justify-between items-start max-w-7xl mx-auto gap-8">
+<div class="max-w-sm">
+<span class="text-lg font-bold text-neutral-900 dark:text-neutral-50 font-serif mb-4 block">Gran Angular</span>
+<p class="font-serif text-sm text-neutral-600 dark:text-neutral-400 leading-relaxed">
+                    © 2026 Gran Angular. Todos los derechos reservados. Una publicación dedicada a la excelencia en el periodismo de profundidad y la investigación académica.
+                </p>
+</div>
+<div class="grid grid-cols-1 gap-y-4">
+<a class="text-neutral-500 dark:text-neutral-400 font-serif text-sm hover:text-neutral-900 dark:hover:text-neutral-50 transition-colors" href="index.html#contacto">Contacto</a>
+</div>
+</div>
+</footer>
+<script>
+  window.addEventListener('scroll', () => {
+    const header = document.getElementById('mainHeader');
+    if (window.scrollY > 50) {
+      header.classList.remove('bg-transparent');
+      header.classList.add('bg-black/90', 'backdrop-blur-sm');
+    } else {
+      header.classList.add('bg-transparent');
+      header.classList.remove('bg-black/90', 'backdrop-blur-sm');
+    }
+  });
+</script>
+</body></html>

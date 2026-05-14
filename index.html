@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Newsreader:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    body {
+      background-color: #f8f9fa;
+    }
+  </style>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+                  "on-tertiary-container": "#968065",
+                  "primary-fixed": "#dce2f7",
+                  "on-primary-fixed": "#141b2b",
+                  "on-primary": "#ffffff",
+                  "background": "#f8f9fa",
+                  "outline": "#76777d",
+                  "on-secondary-fixed": "#001a42",
+                  "on-secondary-container": "#fefcff",
+                  "inverse-on-surface": "#f0f1f2",
+                  "on-primary-container": "#7d8497",
+                  "inverse-surface": "#2e3132",
+                  "primary-fixed-dim": "#c0c6db",
+                  "on-tertiary-fixed": "#261906",
+                  "primary": "#000000",
+                  "secondary-fixed": "#d8e2ff",
+                  "on-tertiary": "#ffffff",
+                  "error": "#ba1a1a",
+                  "on-secondary": "#ffffff",
+                  "on-surface-variant": "#45464c",
+                  "on-surface": "#191c1d",
+                  "surface-container": "#edeeef",
+                  "error-container": "#ffdad6",
+                  "primary-container": "#141b2b",
+                  "tertiary-fixed": "#f9debf",
+                  "secondary-container": "#2170e4",
+                  "on-error-container": "#93000a",
+                  "tertiary-container": "#261906",
+                  "surface-container-low": "#f3f4f5",
+                  "outline-variant": "#c6c6cd",
+                  "surface-bright": "#f8f9fa",
+                  "inverse-primary": "#c0c6db",
+                  "surface-dim": "#d9dadb",
+                  "on-background": "#191c1d",
+                  "on-tertiary-fixed-variant": "#55442d",
+                  "surface-container-highest": "#e1e3e4",
+                  "surface-container-high": "#e7e8e9",
+                  "secondary-fixed-dim": "#adc6ff",
+                  "surface-tint": "#575e70",
+                  "secondary": "#0058be",
+                  "tertiary-fixed-dim": "#dcc2a4",
+                  "surface-variant": "#e1e3e4",
+                  "on-error": "#ffffff",
+                  "on-secondary-fixed-variant": "#004395",
+                  "on-primary-fixed-variant": "#404758",
+                  "surface": "#f8f9fa",
+                  "tertiary": "#000000",
+                  "surface-container-lowest": "#ffffff"
+          },
+          "borderRadius": {
+                  "DEFAULT": "0.25rem",
+                  "lg": "0.5rem",
+                  "xl": "0.75rem",
+                  "full": "9999px"
+          },
+          "spacing": {
+                  "gutter": "24px",
+                  "content-max-width": "720px",
+                  "unit": "8px",
+                  "margin-page": "64px",
+                  "section-gap": "120px"
+          },
+          "fontFamily": {
+                  "meta": ["Inter"],
+                  "h2": ["Newsreader"],
+                  "display-xl": ["Newsreader"],
+                  "h3": ["Newsreader"],
+                  "body-md": ["Inter"],
+                  "label-caps": ["Inter"],
+                  "h1": ["Newsreader"],
+                  "body-lg": ["Inter"]
+          },
+          "fontSize": {
+                  "meta": ["14px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                  "h2": ["32px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                  "display-xl": ["60px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "400"}],
+                  "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                  "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                  "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                  "h1": ["48px", {"lineHeight": "1.2", "fontWeight": "400"}],
+                  "body-lg": ["18px", {"lineHeight": "1.7", "fontWeight": "400"}]
+          }
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-background text-on-background selection:bg-secondary-fixed">
+<!-- Top Navigation Bar -->
+<nav class="bg-white dark:bg-gray-950 flex justify-between items-center w-full px-8 py-4 max-w-screen-2xl mx-auto border-b border-gray-200 dark:border-gray-800 sticky top-0 z-50">
+<div class="font-serif text-xl font-bold text-gray-900 dark:text-gray-50 tracking-tight">Gran Angular</div>
+<div class="hidden md:flex gap-8">
+</div>
+<a href="#contacto" class="bg-primary text-on-primary px-6 py-2 font-label-caps text-label-caps uppercase tracking-widest hover:opacity-90 transition-all duration-300">Contacto</a>
+</nav>
+<main class="max-w-screen-2xl mx-auto px-8 py-16 space-y-32">
+<!-- Hero Section -->
+<header class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-5 space-y-8">
+<span class="inline-block bg-secondary-fixed text-on-secondary-fixed px-3 py-1 font-label-caps text-label-caps tracking-widest uppercase">Research Portfolio</span>
+<h1 class="font-h1 text-h1 text-primary leading-[1.1]">El género periodístico como medio de relacionar el acontecimiento con el contexto</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">Una exploración profunda sobre la evolución de las narrativas informativas y su capacidad para dotar de sentido a la realidad contemporánea a través del análisis estructural.</p>
+<div class="flex gap-4 pt-4">
+<button onclick="location.href='genero-periodistico-contexto.html'" class="bg-primary text-on-primary px-8 py-4 font-label-caps text-label-caps uppercase tracking-widest flex items-center gap-2 group cursor-pointer">
+            Leer Introducción
+            <span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+<script>
+function openVideoModal() {
+  document.getElementById('videoFrame').src = 'https://www.youtube.com/embed/sZ9BQ2OrDXY?autoplay=1';
+  document.getElementById('videoModal').showModal();
+}
+</script>
+</div>
+</div>
+<div class="lg:col-span-7 relative">
+<div class="aspect-video w-full bg-surface-container-high border border-outline-variant overflow-hidden group relative cursor-pointer" onclick="openVideoModal()">
+<img alt="Journalism Context Hero" class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" data-alt="dramatic wide shot of a classic printing press in a dark studio with cinematic spotlight highlighting the mechanical details" src="https://images.unsplash.com/photo-1495020689067-958852a7765e?q=80&w=1469&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"/>
+<div class="absolute inset-0 bg-primary/20 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+<span class="material-symbols-outlined text-on-primary text-6xl" style="font-variation-settings: 'FILL' 1;">play_circle</span>
+</div>
+</div>
+<dialog id="videoModal" class="p-0 rounded-lg backdrop:bg-black/80 backdrop:backdrop-blur-sm max-w-4xl w-full" onclose="document.getElementById('videoFrame').src=''">
+<div class="relative">
+<iframe id="videoFrame" class="w-[800px] h-[450px] max-w-full" src="" title="Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+<button onclick="document.getElementById('videoModal').close()" class="absolute -top-10 right-0 text-white text-2xl hover:text-gray-300">&times;</button>
+</div>
+</dialog>
+<div class="absolute -bottom-6 -right-6 hidden xl:block bg-white p-6 border border-outline-variant w-48 shadow-sm">
+<p class="font-label-caps text-[10px] text-on-surface-variant uppercase mb-2">Publicación actual</p>
+<p class="font-h3 text-h3 text-[16px] leading-tight">Periodismo IV: El género periodístico</p>
+</div>
+</div>
+</header>
+<!-- Bento Grid Section -->
+<section class="space-y-12">
+<div class="flex justify-between items-end border-b border-outline-variant pb-8">
+<h2 class="font-h2 text-h2 text-primary">Investigaciones Principales</h2>
+<p class="font-meta text-meta text-on-surface-variant italic">Análisis curado del ecosistema mediático</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Wide Card Top -->
+<article class="md:col-span-2 relative h-[400px] overflow-hidden group border border-outline-variant bg-white group-hover:bg-black/60 transition-all duration-500">
+<div class="absolute inset-0 z-0 overflow-hidden">
+<img alt="Surgimiento del Periodismo Literario" class="w-full h-full object-cover scale-105 group-hover:scale-100 transition-all duration-700 group-hover:grayscale-0 group-hover:opacity-100 opacity-30 grayscale" data-alt="top view of an antique typewriter on a minimalist white desk with scattered paper and ink pens" src="https://images.unsplash.com/photo-1505682634904-d7c8d95cdc50?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"/>
+</div>
+<div class="relative z-10 p-12 h-full flex flex-col justify-end max-w-2xl group-hover:text-white transition-all duration-500">
+<div class="flex items-center gap-3 mb-4">
+<span class="bg-[#eef2ff] text-secondary px-3 py-1 font-label-caps text-label-caps uppercase group-hover:bg-white group-hover:text-black transition-all duration-500">IA ENHANCED</span>
+<span class="font-meta text-meta text-on-surface-variant group-hover:text-gray-300 transition-all duration-500">Mayo 2024</span>
+</div>
+<h3 class="font-h1 text-h2 text-primary mb-4 group-hover:text-white transition-all duration-500">Surgimiento del Periodismo Literario</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6 group-hover:text-gray-200 transition-all duration-500">Un recorrido histórico desde las crónicas de Indias hasta la consolidación de la "narrative non-fiction" como herramienta de rigor y belleza estética.</p>
+<a class="font-label-caps text-label-caps text-primary border-b border-primary w-fit pb-1 hover:text-secondary hover:border-secondary transition-all duration-500 group-hover:text-white group-hover:border-white" href="surgimiento-periodismo-literario.html">Explorar Estudio</a>
+</div>
+</article>
+<!-- Narrow Card Left (Middle Row) -->
+<article class="relative min-h-[500px] p-10 flex flex-col border border-outline-variant bg-surface-container-lowest group">
+<div class="mb-auto">
+<div class="flex items-center gap-3 mb-6">
+<span class="bg-[#eef2ff] text-secondary px-3 py-1 font-label-caps text-label-caps uppercase">IA ENHANCED</span>
+</div>
+<h3 class="font-h2 text-h3 text-primary mb-4 leading-tight">Géneros Periodísticos Interpretativos</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">Más allá del dato: el papel del análisis y el reportaje de profundidad en la construcción de la opinión pública.</p>
+</div>
+<div class="mt-8 overflow-hidden aspect-square mb-6">
+<img alt="Géneros Interpretativos" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500" data-alt="monochrome close up of stacked daily newspapers on a wooden table with morning sunlight through a window" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcYGie8mmmOOqNNtKs2Z99tXrSq_BFChawvO8eAQm0Sm5vXpD6Y1Hg5h8bHRDqU3M2WKJTlmGUtER7j9Kgcp9mgClsd8Gt3gopeGLLKDqryGlnZJQlh_zsOSWeZEqwrYQSUHaF3Rsy9p5m26FR65LM3-6mYWe5JVUz34fJ17SHV2TCDwgIX6IKPEQnbOou4AB-iO8WBL51Do5aNPbYZ16bparlfA5qmRfFiuh__IxTbbtnojd_8L-BfKP9Kmj9XmpmBbrcm6yorrw"/>
+</div>
+<a href="generos-interpretativos.html" class="font-label-caps text-label-caps text-primary border-b border-primary w-fit pb-1 hover:text-secondary hover:border-secondary transition-all duration-500">Explorar Estudio</a>
+</article>
+<!-- Narrow Card Right (Middle Row) - Download Resources Integrated -->
+<article class="relative min-h-[500px] p-10 flex flex-col border border-outline-variant bg-primary-container text-on-primary">
+<div class="mb-12">
+<div class="flex items-center gap-3 mb-6">
+<span class="bg-secondary text-white px-3 py-1 font-label-caps text-label-caps uppercase">Recursos</span>
+</div>
+<h3 class="font-h2 text-h3 text-white mb-6">Materiales de Descarga</h3>
+<div class="space-y-4">
+          <a href="IA_Y_el_periodismo.pdf" download class="flex items-center justify-between p-4 border border-on-primary-container hover:bg-white/10 transition-colors group cursor-pointer">
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-on-primary-container">description</span>
+              <span class="font-meta text-meta">IA y el periodismo.pdf</span>
+            </div>
+            <span class="material-symbols-outlined text-[16px] opacity-0 group-hover:opacity-100 transition-opacity">download</span>
+          </a>
+          <a href="la_cronica_el_rostro_humano_de_la_noticia.pdf" download class="flex items-center justify-between p-4 border border-on-primary-container hover:bg-white/10 transition-colors group cursor-pointer">
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-on-primary-container">description</span>
+              <span class="font-meta text-meta">La crónica: el rostro humano de la noticia.pdf</span>
+            </div>
+            <span class="material-symbols-outlined text-[16px] opacity-0 group-hover:opacity-100 transition-opacity">download</span>
+          </a>
+          <a href="fundamentos de teoria del periodismo.pdf" download class="flex items-center justify-between p-4 border border-on-primary-container hover:bg-white/10 transition-colors group cursor-pointer">
+            <div class="flex items-center gap-3">
+              <span class="material-symbols-outlined text-on-primary-container">description</span>
+              <span class="font-meta text-meta">Fundamentos de teoría del periodismo.pdf</span>
+            </div>
+            <span class="material-symbols-outlined text-[16px] opacity-0 group-hover:opacity-100 transition-opacity">download</span>
+          </a>
+        </div>
+</div>
+<div class="mt-auto">
+<p class="font-meta text-meta text-on-primary-container italic border-t border-on-primary-container pt-6 mb-4">Acceso exclusivo para investigadores y estudiantes registrados en la red académica.</p>
+<a href="materiales.html" class="font-label-caps text-label-caps text-white border-b border-white w-fit pb-1 hover:text-secondary hover:border-secondary transition-all duration-500">Ver Materiales</a>
+</div>
+</article>
+<!-- Wide Card Bottom -->
+<article class="md:col-span-2 grid grid-cols-1 lg:grid-cols-2 border border-outline-variant bg-white overflow-hidden group">
+<div class="relative h-64 lg:h-auto overflow-hidden order-2 lg:order-1">
+<img alt="Identidad Gráfica" class="w-full h-full scale-[1.30] object-cover group-hover:scale-[1.60] transition-transform duration-1000 grayscale group-hover:grayscale-0" data-alt="high angle shot of a messy designer desk with sketches, a fountain pen, and a high-end camera" src="https://mir-s3-cdn-cf.behance.net/project_modules/fs/8725f1247420255.69dfb519db0f8.jpg"/>
+</div>
+<div class="p-12 flex flex-col justify-center order-1 lg:order-2">
+<div class="flex items-center gap-3 mb-6">
+<span class="bg-[#eef2ff] text-secondary px-3 py-1 font-label-caps text-label-caps uppercase">IA ENHANCED</span>
+<span class="font-meta text-meta text-on-surface-variant">Análisis Semiótico</span>
+</div>
+<h3 class="font-h2 text-h2 text-primary mb-4 leading-tight">Identidad Gráfica y Visualidad</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8 leading-relaxed">Cómo la arquitectura visual de un diario influye en la percepción de veracidad y la jerarquización del acontecimiento diario.</p>
+<div class="flex gap-4">
+<a href="identidad-grafica.html" class="border border-primary text-primary px-6 py-3 font-label-caps text-label-caps uppercase tracking-widest hover:bg-primary hover:text-white transition-all">Ver</a>
+</div>
+</div>
+</article>
+<!-- Wide Card Bottom Row 2 - Extra Research -->
+<article class="md:col-span-2 relative h-[300px] border border-outline-variant bg-surface-container-high overflow-hidden flex items-center group hover:bg-black/60 transition-all duration-500">
+<div class="absolute inset-0 z-0">
+<img alt="La Crónica y la Crítica Background" class="w-full h-full object-cover opacity-10 group-hover:opacity-100 group-hover:grayscale-0 transition-all duration-700" data-alt="abstract digital blue and black pattern representing data flow and global connection in a dark room" src="https://img.freepik.com/foto-gratis/fotografo-explorando-lugar-abandonado_23-2150974326.jpg?t=st=1777224400~exp=1777228000~hmac=4b6b42de39af27b98ebac76ce352d6079c5acb11b0420a816aaa68be19831cd7&w=360%20360w,%20https://img.freepik.com/foto-gratis/fotografo-explorando-lugar-abandonado_23-2150974326.jpg?t=st=1777224400~exp=1777228000~hmac=4b6b42de39af27b98ebac76ce352d6079c5acb11b0420a816aaa68be19831cd7&w=740%20740w,%20https://img.freepik.com/foto-gratis/fotografo-explorando-lugar-abandonado_23-2150974326.jpg?t=st=1777224400~exp=1777228000~hmac=4b6b42de39af27b98ebac76ce352d6079c5acb11b0420a816aaa68be19831cd7&w=1060%201060w,%20https://img.freepik.com/foto-gratis/fotografo-explorando-lugar-abandonado_23-2150974326.jpg?t=st=1777224400~exp=1777228000~hmac=4b6b42de39af27b98ebac76ce352d6079c5acb11b0420a816aaa68be19831cd7&w=1480%201480w,%20https://img.freepik.com/foto-gratis/fotografo-explorando-lugar-abandonado_23-2150974326.jpg?w=2000%202000w"/>
+<div class="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-all duration-500"></div>
+</div>
+<div class="relative z-10 p-12 w-full grid grid-cols-1 lg:grid-cols-3 gap-8 items-center group-hover:text-white transition-all duration-500">
+<div class="lg:col-span-2">
+<div class="flex items-center gap-3 mb-4">
+<span class="bg-[#eef2ff] text-secondary px-3 py-1 font-label-caps text-label-caps uppercase group-hover:bg-white group-hover:text-black transition-all duration-500">IA ENHANCED</span>
+</div>
+<h3 class="font-h2 text-h2 text-primary mb-2 group-hover:text-white transition-all duration-500">La Crónica y la Crítica</h3>
+<p class="font-body-md text-body-md text-on-surface-variant group-hover:text-gray-200 transition-all duration-500">La dualidad entre la narración testimonial y el juicio valorativo en el periodismo contemporáneo.</p>
+</div>
+<div class="lg:col-span-1 flex justify-end">
+<a href="cronica-critica.html" class="w-20 h-20 rounded-full border border-primary flex items-center justify-center group-hover:bg-primary group-hover:border-white transition-all duration-500">
+<span class="material-symbols-outlined text-primary group-hover:text-white transition-all duration-500">arrow_outward</span>
+</a>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- Phase 4: Video Reflection Section -->
+<section class="bg-primary-container text-on-primary py-20 px-8 -mx-8">
+<div class="max-w-screen-2xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<div class="space-y-6">
+<span class="inline-block bg-secondary text-white px-3 py-1 font-label-caps text-label-caps tracking-widest uppercase">IA Enhanced</span>
+<h2 class="font-h2 text-h2 text-white leading-tight">Fase 4: Reflexión sobre el Aprendizaje e IA</h2>
+<p class="font-body-lg text-body-lg text-on-primary-container max-w-xl">
+          Un análisis retrospectivo sobre la integración de tecnologías generativas en la investigación periodística contemporánea. Esta reflexión aborda los desafíos éticos, las oportunidades de síntesis informativa y la evolución del criterio editorial en la era de la inteligencia artificial.
+        </p>
+</div>
+<div class="w-full">
+<div class="aspect-video bg-black/20 border border-on-primary-container overflow-hidden">
+          <video class="w-full h-full object-cover" controls preload="metadata">
+            <source src="video.mp4" type="video/mp4">
+            Tu navegador no soporta la etiqueta de video.
+          </video>
+        </div>
+</div>
+</div>
+</section>
+<!-- Footer Quote Section -->
+<section class="max-w-4xl mx-auto text-center py-24 border-t border-outline-variant">
+<span class="material-symbols-outlined text-primary-container text-4xl mb-8">format_quote</span>
+<p class="font-h1 text-h2 text-primary italic leading-snug">"El periodismo es el primer borrador de la historia."</p>
+<p class="font-meta text-meta text-on-surface-variant mt-8 uppercase tracking-[0.2em]">— Philip L. Graham</p>
+</section>
+<!-- Contact Section -->
+<section id="contacto" class="bg-surface-container py-20 px-8 -mx-8">
+<div class="max-w-screen-xl mx-auto">
+<div class="max-w-2xl mx-auto text-center space-y-8">
+<h2 class="font-h2 text-h2 text-primary">Contacto</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">¿Tienes preguntas sobre nuestras investigaciones? ¿Quieres colaborar o necesitas más información? Escríbenos.</p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 pt-8">
+<div class="flex items-start gap-4 justify-center">
+<span class="material-symbols-outlined text-secondary text-2xl">email</span>
+<div class="text-left">
+<p class="font-meta text-meta text-on-surface-variant uppercase tracking-wider mb-1">Email</p>
+<a href="mailto:contacto@journalrepository.com" class="font-body-md text-body-md text-primary hover:text-secondary transition-colors">yaurimaarsg30@gmail.com</a>
+</div>
+</div>
+<div class="flex items-start gap-4 justify-center">
+<span class="material-symbols-outlined text-secondary text-2xl">location_on</span>
+<div class="text-left">
+<p class="font-meta text-meta text-on-surface-variant uppercase tracking-wider mb-1">Ubicación</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Falcón, Venezuela</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Component -->
+<footer class="bg-gray-50 dark:bg-gray-900 w-full border-t border-gray-200 dark:border-gray-800">
+<div class="max-w-screen-2xl mx-auto py-12 px-8 flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="font-serif italic text-lg text-gray-900 dark:text-gray-50">Gran Angular</div>
+<div class="flex flex-wrap justify-center gap-8">
+</div>
+<p class="font-sans text-xs uppercase tracking-widest text-gray-500 dark:text-gray-400 text-center md:text-right">
+        © 2026 Gran Angular. Todos los derechos reservados.
+      </p>
+</div>
+</footer>
+</body></html>
